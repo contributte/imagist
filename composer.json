@@ -6,7 +6,7 @@
     "MIT"
   ],
   "require": {
-    "php": ">=8.2",
+    "php": ">=8.3",
     "ext-fileinfo": "*",
     "nette/utils": "^4.0.3",
     "league/flysystem": "^2.5.0 || ^3.23.0",
