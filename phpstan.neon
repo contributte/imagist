@@ -5,6 +5,9 @@ parameters:
 	level: 8
 	phpVersion: 80200
 
+	bootstrapFiles:
+		- phpstan-bootstrap.php
+
 	scanDirectories:
 		- src
 
@@ -60,6 +63,9 @@ parameters:
 			path: src/Bridge/Nette/Tracy/ImagistBlueScreen.php
 		-
 			identifier: arguments.count
+			path: src/Bridge/Nette/Tracy/ImagistBlueScreen.php
+		-
+			identifier: property.deprecated
 			path: src/Bridge/Nette/Tracy/ImagistBlueScreen.php
 
 		# Covariance issues (Doctrine EventSubscriber, Latte Extension)

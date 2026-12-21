@@ -42,20 +42,17 @@ final class ResizeOperation extends OperationAsFilter
 	}
 
 	/**
-	 * @return array{int, int}
+	 * @return array{positive-int, positive-int}
 	 */
 	public function calculateWithMode(int $srcWidth, int $srcHeight): array
 	{
-		/** @var array{int, int} $calculated */
-		$calculated = Image::calculateSize(
+		return Image::calculateSize(
 			$srcWidth,
 			$srcHeight,
 			$this->width,
 			$this->height,
 			$this->getIntMode($this->mode) // @phpstan-ignore-line
 		);
-
-		return $calculated;
 	}
 
 	/**
