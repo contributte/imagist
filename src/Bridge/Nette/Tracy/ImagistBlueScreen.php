@@ -6,6 +6,7 @@ use Contributte\Imagist\Bridge\Nette\Tracy\BlueScreen\BlueScreenBacktraceInterfa
 use Contributte\Imagist\Bridge\Nette\Tracy\BlueScreen\ExceptionImageProviderInterface;
 use Throwable;
 use Tracy\BlueScreen;
+use Tracy\Debugger;
 
 final class ImagistBlueScreen
 {
@@ -56,7 +57,7 @@ final class ImagistBlueScreen
 
 	private static function isCollapsed(BlueScreen $blueScreen, string $file): bool
 	{
-		$collapsePaths = $blueScreen->collapsePaths;
+		$collapsePaths = Debugger::$transparentPaths;
 		$collapsePaths[] = dirname(__DIR__, 4);
 
 		$file = strtr($file, '\\', '/') . '/';

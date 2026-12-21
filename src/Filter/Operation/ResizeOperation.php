@@ -42,7 +42,7 @@ final class ResizeOperation extends OperationAsFilter
 	}
 
 	/**
-	 * @return array{int, int}
+	 * @return array{positive-int, positive-int}
 	 */
 	public function calculateWithMode(int $srcWidth, int $srcHeight): array
 	{
