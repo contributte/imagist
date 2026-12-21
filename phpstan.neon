@@ -61,6 +61,9 @@ parameters:
 		-
 			identifier: arguments.count
 			path: src/Bridge/Nette/Tracy/ImagistBlueScreen.php
+		-
+			identifier: property.deprecated
+			path: src/Bridge/Nette/Tracy/ImagistBlueScreen.php
 
 		# Covariance issues (Doctrine EventSubscriber, Latte Extension)
 		-
